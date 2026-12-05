@@ -798,6 +798,18 @@
   // Helpers
   // --------------------------------------------------------------------------
   function submitJson(url, payload, feedbackEl, onSuccess, onFinally) {
+    if (document.body.getAttribute('data-static-demo') === 'true') {
+      const isBooking = url.indexOf('book_table') !== -1;
+      const refCode = 'SRV-' + Math.random().toString(36).substring(2, 8).toUpperCase();
+      const demoMsg = isBooking
+        ? 'Your table booking request has been received! Reference: <strong>' + refCode + '</strong><br>તમારું ટેબલ બુકિંગ સફળતાપૂર્વક નોંધાયું છે!'
+        : 'Thank you! Your message has been sent to Hotel Shree Ram Village.<br>આભાર! તમારો મેસેજ અમને મળી ગયો છે.';
+      showFeedback(feedbackEl, true, demoMsg);
+      if (typeof onSuccess === 'function') onSuccess({ success: true, booking_code: refCode });
+      if (typeof onFinally === 'function') onFinally();
+      return;
+    }
+
     fetch(url, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },

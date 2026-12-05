@@ -1,0 +1,1240 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>હોટલ શ્રી રામ વિલેજ | Hotel Shree Ram Village</title>
+  <meta name="description" content="Hotel Shree Ram Village brings you authentic Gujarati Thali, fresh ingredients, warm traditional hospitality, and a joyful family dining atmosphere.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-static-demo="true">
+
+<!-- ========================================================================
+     Sticky Header / Bilingual Navbar
+     ======================================================================== -->
+<header class="site-header" id="top">
+  <div class="container navbar">
+    <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false">
+      &#9776;
+    </button>
+
+    <a href="#home" class="brand">
+      <div class="brand-crest" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M8 12a4 4 0 0 0 8 0"/>
+          <path d="M12 3v3M12 18v3M3 12h3M18 12h3"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <span class="brand-gu t-gu">હોટલ શ્રી રામ વિલેજ</span>
+        <span class="brand-en t-en">Hotel Shree Ram Village</span>
+      </div>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li>
+          <a href="#home">
+            <span class="nav-gu t-gu">મુખ્ય પૃષ્ઠ</span>
+            <span class="nav-en t-en">Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="#menu">
+            <span class="nav-gu t-gu">મેનુ</span>
+            <span class="nav-en t-en">Menu</span>
+          </a>
+        </li>
+        <li>
+          <a href="#booking">
+            <span class="nav-gu t-gu">બુકિંગ</span>
+            <span class="nav-en t-en">Booking</span>
+          </a>
+        </li>
+        <li>
+          <a href="#about">
+            <span class="nav-gu t-gu">અમારા વિશે</span>
+            <span class="nav-en t-en">About Us</span>
+          </a>
+        </li>
+        <li>
+          <a href="#contact">
+            <span class="nav-gu t-gu">સંપર્ક</span>
+            <span class="nav-en t-en">Contact Us</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Mobile Dropdown Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="#home"><span class="t-gu">મુખ્ય પૃષ્ઠ</span><span class="t-en">Home</span></a>
+    <a href="#about"><span class="t-gu">અમારી વિશેષતા</span><span class="t-en">Our Specialty</span></a>
+    <a href="#hospitality"><span class="t-gu">લાઇવ સર્વિંગ</span><span class="t-en">Hospitality</span></a>
+    <a href="#menu"><span class="t-gu">મેનુ</span><span class="t-en">Menu</span></a>
+    <a href="#booking"><span class="t-gu">ટેબલ બુકિંગ</span><span class="t-en">Book a Table</span></a>
+    <a href="#management"><span class="t-gu">મેનેજમેન્ટ</span><span class="t-en">Management</span></a>
+    <a href="#contact"><span class="t-gu">સ્થાન અને સંપર્ક</span><span class="t-en">Contact Us</span></a>
+  </div>
+</header>
+
+<!-- ========================================================================
+     Section 1: Hero Banner Carousel
+     ======================================================================== -->
+<section class="hero-section" id="home">
+  <div class="hero-slides">
+    <div class="hero-slide active" style="background-image: url('assets/images/hero-restaurant.jpg');"></div>
+    <div class="hero-slide" style="background-image: url('assets/images/live-serving.jpg');"></div>
+    <div class="hero-slide" style="background-image: url('assets/images/booking-bg.jpg');"></div>
+  </div>
+  <div class="hero-overlay"></div>
+
+  <button type="button" class="hero-arrow prev" id="heroPrev" aria-label="Previous slide">&#10094;</button>
+  <button type="button" class="hero-arrow next" id="heroNext" aria-label="Next slide">&#10095;</button>
+
+  <div class="hero-content">
+    <span class="hero-kicker">
+      <span class="t-gu">શુદ્ધ ગુજરાતી સ્વાદ</span>
+      <span class="bilingual-slash">•</span>
+      <span class="t-en">Traditional Family Dining</span>
+    </span>
+    <h1 class="hero-title-gu t-gu">હોટલ શ્રી રામ વિલેજ</h1>
+    <h2 class="hero-title-en t-en">Hotel Shree Ram Village</h2>
+    <p class="hero-subtitle">
+      <span class="t-gu">સ્વાદિષ્ટ ગુજરાતી થાળી અને ફન ફેમિલી ટાઇમ</span>
+      <span class="bilingual-slash">|</span>
+      <span class="t-en">Authentic Gujarati Thali &amp; Fun Family Time</span>
+    </p>
+    <a href="#booking" class="btn-gold-pill">
+      <span class="cta-gu t-gu">ટેબલ બુક કરો</span>
+      <span class="cta-en t-en">Book a Table</span>
+    </a>
+  </div>
+</section>
+
+<!-- ========================================================================
+     Section 2: Our Specialty - Gujarati Thali
+     ======================================================================== -->
+<section class="section-pad specialty-section" id="about">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title-gu t-gu">અમારી વિશેષતા - ગુજરાતી થાળી</h2>
+      <p class="section-title-en t-en">Our Specialty - Authentic Gujarati Thali</p>
+      <div class="ornament-divider"><span></span><i>&#10022;</i><span></span></div>
+    </div>
+
+    <div class="specialty-grid">
+      <div class="specialty-col">
+        <article class="feature-card">
+          <div class="feature-head">
+            <div class="feature-icon">&#127858;</div>
+            <h3>
+              <span class="t-gu">અસલ ગુજરાતી સ્વાદ</span>
+              <span class="bilingual-slash">/</span>
+              <span class="t-en">Authentic Flavors</span>
+            </h3>
+          </div>
+          <p>
+            <span class="t-gu">પરંપરાગત મસાલા અને શુદ્ધ દેશી ઘીમાંથી બનેલી સ્વાદિષ્ટ વાનગીઓ.</span>
+            <span class="bilingual-slash"> </span>
+            <span class="t-en">Prepared with pure ghee and time-honored Kathiyawadi &amp; Gujarati spices.</span>
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-head">
+            <div class="feature-icon">&#127807;</div>
+            <h3>
+              <span class="t-gu">પરંપરાગત મહેમાનગતિ</span>
+              <span class="bilingual-slash">/</span>
+              <span class="t-en">Traditional Recipes</span>
+            </h3>
+          </div>
+          <p>
+            <span class="t-gu">દાદીમાની પરંપરાગત રેસીપી અને પ્રેમથી પીરસાતું ઘર જેવું ભોજન.</span>
+            <span class="bilingual-slash"> </span>
+            <span class="t-en">Home-style recipes cooked fresh daily with heartfelt Gujarati hospitality.</span>
+          </p>
+        </article>
+      </div>
+
+      <div class="thali-showcase" id="thaliShowcase">
+        <div class="thali-ring" id="thaliRing" title="Click to replay 4-second Thali preparation">
+          <img class="thali-fallback-img" src="assets/images/gujarati-thali.jpg" alt="Royal Gujarati Thali at Hotel Shree Ram Village">
+          <canvas id="thaliBuilderCanvas" class="thali-builder-canvas" width="760" height="760" aria-label="Animated Gujarati Thali preparation"></canvas>
+        </div>
+        <div class="thali-prep-status" id="thaliPrepStatus">
+          <span class="thali-status-dot"></span>
+          <span id="thaliStepLabel">&#127855; ૧. ગુલાબજાંબુ • Serving Gulab Jamun...</span>
+        </div>
+      </div>
+
+      <div class="specialty-col">
+        <article class="feature-card">
+          <div class="feature-head">
+            <div class="feature-icon">&#129367;</div>
+            <h3>
+              <span class="t-gu">તાજી અને સ્વાદિષ્ટ સામગ્રી</span>
+              <span class="bilingual-slash">/</span>
+              <span class="t-en">Fresh Ingredients</span>
+            </h3>
+          </div>
+          <p>
+            <span class="t-gu">દરરોજ તાજા શાકભાજી, ગુણવત્તાયુક્ત અનાજ અને સ્વચ્છ રસોડામાં તૈયાર ભોજન.</span>
+            <span class="bilingual-slash"> </span>
+            <span class="t-en">Farm-fresh vegetables and hand-picked spices prepared in a spotless kitchen.</span>
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-head">
+            <div class="feature-icon">&#127854;</div>
+            <h3>
+              <span class="t-gu">કેસર શ્રીખંડ અને મીઠાઈ</span>
+              <span class="bilingual-slash">/</span>
+              <span class="t-en">Saffron Shrikhand &amp; Sweets</span>
+            </h3>
+          </div>
+          <p>
+            <span class="t-gu">ગરમાગરમ ગુલાબજાંબુ, કેસર-પિસ્તા શ્રીખંડ અને ઠંડી મસાલા છાશ સાથે.</span>
+            <span class="bilingual-slash"> </span>
+            <span class="t-en">Served with rich saffron shrikhand, warm gulab jamun, and chilled chaas.</span>
+          </p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================================
+     Section 3: Live Serving & Experience Our Hospitality
+     ======================================================================== -->
+<section class="section-pad hospitality-section" id="hospitality">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title-gu t-gu">લાઇવ સર્વિંગ અને મહેમાનગતિ</h2>
+      <p class="section-title-en t-en">Live Serving &amp; Experience Our Hospitality</p>
+      <div class="ornament-divider"><span></span><i>&#10022;</i><span></span></div>
+    </div>
+
+    <div class="hospitality-layout">
+      <div class="ornate-frame serving-video-frame" id="hospitalityFrame">
+        <!-- Fallback poster while canvas initializes -->
+        <img class="serving-poster-img" src="assets/images/live-serving.jpg" alt="Warm Gujarati Thali Live Serving">
+        <canvas id="liveServingCanvas" class="serving-video-canvas" width="800" height="520" aria-label="Live Serving Food Animation Video"></canvas>
+
+        <!-- Live Serving Video Player Overlay -->
+        <div class="serving-video-ui">
+          <div class="serving-live-pill">
+            <span class="live-dot"></span>
+            <span id="servingSceneLabel">લાઇવ સર્વિંગ • Pouring Hot Dal</span>
+          </div>
+        </div>
+
+        <div class="hospitality-caption serving-video-caption">
+          <div>
+            <h3>
+              <span class="t-gu">ગરમાગરમ લાઇવ સર્વિંગ</span>
+              <span class="bilingual-slash">/</span>
+              <span class="t-en">Warm Table-Side Serving</span>
+            </h3>
+            <p>
+              <span class="t-gu">અમારા મહેમાનોને પ્રેમ અને સન્માન સાથે ગરમાગરમ થાળી પીરસવામાં આવે છે.</span>
+              <span class="bilingual-slash"> </span>
+              <span class="t-en">Attentive traditional service bringing steaming dishes straight to your table.</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Video Player Control Bar (like Desktop View Video) -->
+        <div class="serving-controls-bar" id="servingControlsBar">
+          <button type="button" class="sv-play-btn" id="servingPlayBtn" aria-label="Play or pause serving video">&#10074;&#10074;</button>
+          <div class="sv-progress-track" id="servingProgressTrack" role="slider" aria-label="Video progress" tabindex="0">
+            <div class="sv-progress-fill" id="servingProgressFill"></div>
+          </div>
+          <span class="sv-time" id="servingTimeLabel">00:00 / 00:16</span>
+        </div>
+      </div>
+
+      <div class="hospitality-right">
+        <div class="info-highlight-box">
+          <h3>
+            <span class="t-gu">તાજગી, સ્વાદ અને ફોટો ઝોન</span>
+            <span class="bilingual-slash">•</span>
+            <span class="t-en">Freshness &amp; Photo Prop Zone</span>
+          </h3>
+          <p>
+            <span class="t-gu">પરિવાર, કપલ અને બાળકો માટે ખાસ સેલ્ફી સ્પોટ અને ફોટો સેશન પ્રોપ્સ ઉપલબ્ધ છે.</span>
+            <span class="bilingual-slash"> </span>
+            <span class="t-en">Dedicated selfie booth &amp; fun photo session props available for families, couples, and kids!</span>
+          </p>
+        </div>
+
+        <div class="selfie-spot-card" id="selfieSpotCard" data-scene="0" title="Scroll or click to see Family, Couple & Kids Photo Props">
+          <div class="selfie-stage">
+            <img class="selfie-img-main" src="assets/images/family-selfie.jpg" alt="Family, Couple and Kids Selfie Spot at Hotel Shree Ram Village">
+            <img class="selfie-img-booth" src="assets/images/hero-restaurant.jpg" alt="Hotel Courtyard Photo Prop Booth">
+
+            <!-- Festive Hotel Photo-Session Prop Frame -->
+            <div class="prop-booth-frame" aria-hidden="true">
+              <span class="prop-sticker prop-top-left">&#127880;</span>
+              <span class="prop-sticker prop-mid-right">&#128081;</span>
+              <div class="polaroid-strip">
+                <span class="mini-polaroid">&#128106; Family</span>
+                <span class="mini-polaroid">&#128145; Couple</span>
+                <span class="mini-polaroid">&#129490; Kids</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Camera Viewfinder & Selfie Flash Animation -->
+          <div class="selfie-camera-overlay" aria-hidden="true">
+            <span class="vf-corner vf-tl"></span>
+            <span class="vf-corner vf-tr"></span>
+            <span class="vf-corner vf-bl"></span>
+            <span class="vf-corner vf-br"></span>
+            <div class="vf-focus-ring"></div>
+            <div class="selfie-flash"></div>
+            <div class="selfie-snap-pill" id="selfieSnapPill">&#128248; Click! Happy Family</div>
+            <span class="selfie-heart h1">&#10084;</span>
+            <span class="selfie-heart h2">&#10024;</span>
+            <span class="selfie-heart h3">&#10084;</span>
+          </div>
+
+          <div class="selfie-badge" id="selfiePropBadge">I <span>&#10084;</span> FAMILY</div>
+
+          <div class="selfie-footer-label">
+            <div class="selfie-caption-text" id="selfieCaptionText">
+              <span class="t-gu">આનંદની પળો • પરિવાર સાથે સેલ્ફી</span>
+              <span class="bilingual-slash">•</span>
+              <span class="t-en">Family Selfie Spot</span>
+            </div>
+            <div class="selfie-scene-dots" id="selfieSceneDots" aria-label="Photo session scenes">
+              <button type="button" class="sc-dot active" data-scene-idx="0" title="Family Selfie">Family</button>
+              <button type="button" class="sc-dot" data-scene-idx="1" title="Couple Selfie">Couple</button>
+              <button type="button" class="sc-dot" data-scene-idx="2" title="Child Photo">Kids</button>
+              <button type="button" class="sc-dot" data-scene-idx="3" title="Photo Prop Booth">Props</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================================
+     Section 4: Dynamic Menu Board (MySQL / phpMyAdmin Driven)
+     ======================================================================== -->
+<section class="section-pad menu-section" id="menu" data-thought-dishes="[&quot;🤔 અનલિમિટેડ ગુજરાતી થાળી (Unlimited Gujarati Thali)?&quot;,&quot;🤔 દાળ ફ્રાય (Dal Fry)?&quot;,&quot;🤔 સાદા ભાત (Plain Steamed Rice)?&quot;,&quot;🤔 વેજ ફ્રાઇડ રાઇસ (Veg. Fried Rice)?&quot;,&quot;🤔 સ્પેશિયલ મસાલા ચા (Special Masala Chai)?&quot;,&quot;🤔 સ્પેશિયલ શ્રી રામ વિલેજ થાળી (Special Shree Ram Village Thali)?&quot;]">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title-gu t-gu">અમારું મેનુ</h2>
+      <p class="section-title-en t-en">Our Menu</p>
+      <div class="ornament-divider"><span></span><i>&#10022;</i><span></span></div>
+    </div>
+
+    <div class="menu-filter-bar" role="tablist" aria-label="Menu category filter">
+      <button type="button" class="menu-tab-btn active" data-category="all">
+        <span class="t-gu">બધું મેનુ</span><span class="bilingual-slash">/</span><span class="t-en">All Menu</span>
+      </button>
+              <button type="button" class="menu-tab-btn" data-category="gujarati-thali">
+          <span class="t-gu">ગુજરાતી થાળી</span>
+          <span class="bilingual-slash">/</span>
+          <span class="t-en">Gujarati Thali</span>
+        </button>
+              <button type="button" class="menu-tab-btn" data-category="dal">
+          <span class="t-gu">દાળ</span>
+          <span class="bilingual-slash">/</span>
+          <span class="t-en">Dal</span>
+        </button>
+              <button type="button" class="menu-tab-btn" data-category="rice-pulao">
+          <span class="t-gu">રાઇસ અને પુલાવ</span>
+          <span class="bilingual-slash">/</span>
+          <span class="t-en">Rice &amp; Pulao</span>
+        </button>
+              <button type="button" class="menu-tab-btn" data-category="chinese-rice">
+          <span class="t-gu">ચાઇનીઝ રાઇસ</span>
+          <span class="bilingual-slash">/</span>
+          <span class="t-en">Chinese Rice</span>
+        </button>
+              <button type="button" class="menu-tab-btn" data-category="tea-coffee">
+          <span class="t-gu">ચા - કોફી</span>
+          <span class="bilingual-slash">/</span>
+          <span class="t-en">Tea &amp; Coffee</span>
+        </button>
+          </div>
+
+    <div class="menu-board">
+      <aside class="menu-photo-rail" aria-label="Featured dishes">
+        <div class="menu-photo-card">
+          <img src="assets/images/gujarati-thali.jpg" alt="Gujarati Thali">
+          <div class="photo-label">
+            <span class="t-gu">સ્પેશિયલ ગુજરાતી થાળી</span>
+            <span class="bilingual-slash">•</span>
+            <span class="t-en">Gujarati Thali</span>
+          </div>
+        </div>
+        <div class="menu-photo-card">
+          <img src="assets/images/menu-pulao.jpg" alt="Rice and Pulao">
+          <div class="photo-label">
+            <span class="t-gu">રાઇસ અને પુલાવ</span>
+            <span class="bilingual-slash">•</span>
+            <span class="t-en">Rice &amp; Pulao</span>
+          </div>
+        </div>
+        <div class="menu-photo-card">
+          <img src="assets/images/menu-chai.jpg" alt="Masala Chai">
+          <div class="photo-label">
+            <span class="t-gu">મસાલા ચા અને કોફી</span>
+            <span class="bilingual-slash">•</span>
+            <span class="t-en">Tea &amp; Coffee</span>
+          </div>
+        </div>
+      </aside>
+
+      <div class="menu-categories-grid">
+                            <div class="menu-category-card" data-category="gujarati-thali">
+            <div class="menu-category-head">
+              <h3 class="menu-cat-title">
+                <span class="t-gu">ગુજરાતી થાળી</span>
+                <span class="bilingual-slash">/</span>
+                <span class="t-en">Gujarati Thali</span>
+              </h3>
+              <img class="menu-cat-thumb" src="assets/images/gujarati-thali.jpg" alt="Gujarati Thali">
+            </div>
+
+                                          <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">અનલિમિટેડ ગુજરાતી થાળી</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Unlimited Gujarati Thali</span>
+                                              <span class="special-badge">Special</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">૨ શાક, દાળ, કઢી, ફરસાણ, રોટલી, ભાત, પાપડ, છાશ અને મીઠાઈ</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">2 Sabzi, Dal, Kadhi, Farsan, Rotis, Rice, Papad, Chaas &amp; Sweet</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;280</span>
+                  </div>
+                </div>
+                              <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">સ્પેશિયલ શ્રી રામ વિલેજ થાળી</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Special Shree Ram Village Thali</span>
+                                              <span class="special-badge">Special</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">૩ શાક, કઠોળ, ૨ ફરસાણ, શુદ્ધ ઘીની રોટલી, મીઠાઈ અને શ્રીખંડ</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">3 Sabzi, Kathol, 2 Farsan, Pure Ghee Rotis, Sweet &amp; Shrikhand</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;350</span>
+                  </div>
+                </div>
+                              <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">બાળકો માટે ગુજરાતી થાળી</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Kids Gujarati Thali</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">બાળકો માટે ખાસ હળવા સ્વાદની થાળી</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Mild flavors curated specially for kids</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;180</span>
+                  </div>
+                </div>
+                                    </div>
+                            <div class="menu-category-card" data-category="dal">
+            <div class="menu-category-head">
+              <h3 class="menu-cat-title">
+                <span class="t-gu">દાળ</span>
+                <span class="bilingual-slash">/</span>
+                <span class="t-en">Dal</span>
+              </h3>
+              <img class="menu-cat-thumb" src="assets/images/menu-pulao.jpg" alt="Dal">
+            </div>
+
+                                          <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">દાળ ફ્રાય</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Dal Fry</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">પરંપરાગત તડકાવાળી દાળ ફ્રાય</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Classic tempered yellow toor dal</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;120</span>
+                  </div>
+                </div>
+                              <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">દાળ ફ્રાય બટર</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Dal Fry Butter</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">માખણથી બનેલી સ્વાદિષ્ટ દાળ ફ્રાય</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Rich butter-finished yellow dal</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;140</span>
+                  </div>
+                </div>
+                              <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">દાળ તડકા</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Dal Tadka</span>
+                                              <span class="special-badge">Special</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">જીરું અને લસણના તડકાવાળી દાળ</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Smoky ghee, cumin and garlic tadka</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;150</span>
+                  </div>
+                </div>
+                              <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">દાળ મખની</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Dal Makhani</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">મલાઈદાર અને ઘટ્ટ દાળ મખની</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Slow-simmered black lentils with cream</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;170</span>
+                  </div>
+                </div>
+                              <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">ગુજરાતી દાળ</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Gujarati Dal</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">ખાટી-મીઠી અસલ ગુજરાતી દાળ</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Sweet and tangy authentic Gujarati dal</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;110</span>
+                  </div>
+                </div>
+                                    </div>
+                            <div class="menu-category-card" data-category="rice-pulao">
+            <div class="menu-category-head">
+              <h3 class="menu-cat-title">
+                <span class="t-gu">રાઇસ અને પુલાવ</span>
+                <span class="bilingual-slash">/</span>
+                <span class="t-en">Rice &amp; Pulao</span>
+              </h3>
+              <img class="menu-cat-thumb" src="assets/images/menu-pulao.jpg" alt="Rice &amp; Pulao">
+            </div>
+
+                                          <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">સાદા ભાત</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Plain Steamed Rice</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">ગરમાગરમ બાસમતી ભાત</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Steamed aromatic basmati rice</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;80</span>
+                  </div>
+                </div>
+                              <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">જીરા રાઇસ</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Jeera Rice</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">ઘી અને જીરાથી વઘારેલા ભાત</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Cumin tempered basmati rice</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;110</span>
+                  </div>
+                </div>
+                              <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">વેજ પુલાવ</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Veg. Pulao</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">તાજા શાકભાજી અને મસાલા સાથે વેજ પુલાવ</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Garden vegetables cooked with fragrant spices</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;150</span>
+                  </div>
+                </div>
+                              <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">સ્પેશિયલ શ્રી રામ વિલેજ પુલાવ</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Sp. Shree Ram Village Pulao</span>
+                                              <span class="special-badge">Special</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">ડ્રાયફ્રુટ અને પનીર સાથે ખાસ વિલેજ પુલાવ</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Chef signature dry-fruit &amp; paneer village pulao</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;190</span>
+                  </div>
+                </div>
+                              <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">વેજ બિરયાની</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Veg. Biryani</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">રાયતા સાથે સ્વાદિષ્ટ વેજ બિરયાની</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Layered aromatic rice served with raita</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;180</span>
+                  </div>
+                </div>
+                              <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">કાશ્મીરી પુલાવ</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Kashmiri Pulao</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">ફળો અને કાજુ-દ્રાક્ષ સાથે કાશ્મીરી પુલાવ</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Mild sweet pulao with fruits and nuts</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;190</span>
+                  </div>
+                </div>
+                                    </div>
+                            <div class="menu-category-card" data-category="chinese-rice">
+            <div class="menu-category-head">
+              <h3 class="menu-cat-title">
+                <span class="t-gu">ચાઇનીઝ રાઇસ</span>
+                <span class="bilingual-slash">/</span>
+                <span class="t-en">Chinese Rice</span>
+              </h3>
+              <img class="menu-cat-thumb" src="assets/images/menu-pulao.jpg" alt="Chinese Rice">
+            </div>
+
+                                          <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">વેજ ફ્રાઇડ રાઇસ</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Veg. Fried Rice</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">તાજા શાકભાજી સાથે વેજ ફ્રાઇડ રાઇસ</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Wok-tossed rice with crunchy veggies</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;150</span>
+                  </div>
+                </div>
+                              <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">મન્ચુરિયન ફ્રાઇડ રાઇસ</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Manchurian Fried Rice</span>
+                                              <span class="special-badge">Special</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">વેજ મન્ચુરિયન સાથે ફ્રાઇડ રાઇસ</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Fried rice tossed with veg manchurian balls</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;170</span>
+                  </div>
+                </div>
+                              <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">શેઝવાન ફ્રાઇડ રાઇસ</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Schezwan Fried Rice</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">તીખા શેઝવાન સ્વાદવાળા રાઇસ</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Spicy schezwan wok-tossed rice</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;160</span>
+                  </div>
+                </div>
+                              <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">ચિલી ગાર્લિક ફ્રાઇડ રાઇસ</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Chilli Garlic Fried Rice</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">લસણ અને મરચાના સ્વાદ સાથે ફ્રાઇડ રાઇસ</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Burnt garlic and red chilli flavored rice</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;170</span>
+                  </div>
+                </div>
+                                    </div>
+                            <div class="menu-category-card" data-category="tea-coffee">
+            <div class="menu-category-head">
+              <h3 class="menu-cat-title">
+                <span class="t-gu">ચા - કોફી</span>
+                <span class="bilingual-slash">/</span>
+                <span class="t-en">Tea &amp; Coffee</span>
+              </h3>
+              <img class="menu-cat-thumb" src="assets/images/menu-chai.jpg" alt="Tea &amp; Coffee">
+            </div>
+
+                                          <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">સ્પેશિયલ મસાલા ચા</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Special Masala Chai</span>
+                                              <span class="special-badge">Special</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">એલચી અને આદુવાળી ગરમાગરમ મસાલા ચા</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Freshly brewed cardamom &amp; ginger tea</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;30</span>
+                  </div>
+                </div>
+                              <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">રજવાડી કુલ્હડ ચા</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Rajwadi Kulhad Chai</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">માટીના કુલ્હડમાં પીરસાતી ખાસ ચા</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Served in traditional earthen clay cup</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;40</span>
+                  </div>
+                </div>
+                              <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">હોટ કોફી</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Hot Coffee</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">ફીણવાળી ગરમ કોફી</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Creamy frothy hot coffee</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;50</span>
+                  </div>
+                </div>
+                              <div class="menu-item-row">
+                  <div class="menu-item-info">
+                    <div class="menu-item-name">
+                      <span class="t-gu">કોલ્ડ કોફી</span>
+                      <span class="bilingual-slash">/</span>
+                      <span class="t-en">Cold Coffee</span>
+                                          </div>
+                                          <div class="menu-item-desc">
+                        <span class="t-gu">ઠંડી મજેદાર કોલ્ડ કોફી</span>
+                        <span class="bilingual-slash">•</span>
+                        <span class="t-en">Chilled blended coffee with ice cream option</span>
+                      </div>
+                                      </div>
+
+                  <div class="menu-item-actions">
+                    <span class="menu-price">&#8377;90</span>
+                  </div>
+                </div>
+                                    </div>
+              </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================================
+     Section 5: Online Table Booking (Saved to MySQL table_bookings)
+     ======================================================================== -->
+<section class="booking-section" id="booking" style="background-image: url('assets/images/booking-bg.jpg');">
+  <div class="booking-overlay"></div>
+  <div class="container booking-grid">
+    <div class="booking-intro">
+      <h2>
+        <span class="t-gu">ટેબલ બુકિંગ</span>
+        <span class="bilingual-slash">/</span>
+        <span class="t-en">Online Table Booking</span>
+      </h2>
+      <p>
+        <span class="t-gu">પરિવાર સાથે રાત્રિભોજન, જન્મદિવસ કે ખાસ પ્રસંગ માટે તમારું ટેબલ અગાઉથી બુક કરો.</span>
+        <span class="bilingual-slash"> </span>
+        <span class="t-en">Reserve your table in advance for family dinners, weekend thali feasts, and group celebrations with zero wait time.</span>
+      </p>
+      <ul class="booking-perks">
+        <li><span class="dot">&#10003;</span><span class="t-gu">તાત્કાલિક બુકિંગ કન્ફર્મેશન</span><span class="bilingual-slash">/</span><span class="t-en">Instant booking reference saved in system</span></li>
+        <li><span class="dot">&#10003;</span><span class="t-gu">એસી હોલ અને ગાર્ડન સીટિંગ ઉપલબ્ધ</span><span class="bilingual-slash">/</span><span class="t-en">AC Family Hall &amp; Open Courtyard options</span></li>
+        <li><span class="dot">&#10003;</span><span class="t-gu">ખુલ્લું છે - સવારે ૧૧ થી રાત્રે ૧૧ વાગ્યા સુધી</span><span class="bilingual-slash">/</span><span class="t-en">Open Daily: 11:00 AM – 11:00 PM</span></li>
+      </ul>
+    </div>
+
+    <div class="booking-card">
+      <h3 class="booking-card-title">
+        <span class="t-gu">ટેબલ રિઝર્વ કરો</span>
+        <span class="bilingual-slash">/</span>
+        <span class="t-en">Reserve Your Table</span>
+      </h3>
+
+      <form id="tableBookingForm" method="POST" action="api/book_table.php">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="customerName">
+              <span class="t-gu">નામ</span><span class="bilingual-slash"> / </span><span class="t-en">Name</span> <span class="req">*</span>
+            </label>
+            <input type="text" id="customerName" name="customer_name" class="form-control" placeholder="Enter your full name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="customerPhone">
+              <span class="t-gu">ફોન નંબર</span><span class="bilingual-slash"> / </span><span class="t-en">Phone Number</span> <span class="req">*</span>
+            </label>
+            <input type="tel" id="customerPhone" name="phone" class="form-control" placeholder="+91 98765 43210" required>
+          </div>
+
+          <div class="form-group">
+            <label for="bookingDate">
+              <span class="t-gu">તારીખ</span><span class="bilingual-slash"> / </span><span class="t-en">Date</span> <span class="req">*</span>
+            </label>
+            <input type="date" id="bookingDate" name="booking_date" class="form-control" required>
+          </div>
+
+          <div class="form-group">
+            <label for="bookingTime">
+              <span class="t-gu">સમય</span><span class="bilingual-slash"> / </span><span class="t-en">Time</span> <span class="req">*</span>
+            </label>
+            <select id="bookingTime" name="booking_time" class="form-control" required>
+              <option value="12:00 PM">12:00 PM (Lunch)</option>
+              <option value="01:00 PM">01:00 PM (Lunch)</option>
+              <option value="02:00 PM">02:00 PM (Lunch)</option>
+              <option value="07:30 PM" selected>07:30 PM (Dinner)</option>
+              <option value="08:30 PM">08:30 PM (Dinner)</option>
+              <option value="09:30 PM">09:30 PM (Dinner)</option>
+              <option value="10:15 PM">10:15 PM (Dinner)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="bookingType">
+              <span class="t-gu">સીટિંગનો પ્રકાર</span><span class="bilingual-slash"> / </span><span class="t-en">Booking Type</span>
+            </label>
+            <select id="bookingType" name="booking_type" class="form-control">
+              <option value="Regular Family Dining">Regular Family Dining</option>
+              <option value="AC Family Hall">AC Family Hall</option>
+              <option value="Open Garden Courtyard">Open Garden Courtyard</option>
+              <option value="Group / Birthday Celebration">Group / Celebration</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="guestCount">
+              <span class="t-gu">મહેમાનોની સંખ્યા</span><span class="bilingual-slash"> / </span><span class="t-en">No. of Guests</span> <span class="req">*</span>
+            </label>
+            <input type="number" id="guestCount" name="guests" class="form-control" min="1" max="200" value="4" required>
+          </div>
+
+          <div class="form-group full">
+            <label for="specialRequest">
+              <span class="t-gu">ખાસ નોંધ</span><span class="bilingual-slash"> / </span><span class="t-en">Special Request (Optional)</span>
+            </label>
+            <input type="text" id="specialRequest" name="special_request" class="form-control" placeholder="Jain thali, high chair, anniversary table, etc.">
+          </div>
+        </div>
+
+        <button type="submit" class="booking-submit-btn">
+          <span class="t-gu">બુક નાઉ</span>
+          <span class="bilingual-slash">/</span>
+          <span class="t-en">Book Now</span>
+        </button>
+
+        <div id="bookingFeedback" class="form-feedback" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================================
+     Section 6: Meet Our Management (Owners & Partners)
+     ======================================================================== -->
+<section class="section-pad management-section" id="management">
+  <div class="container">
+    <div class="section-header dark-mode">
+      <h2 class="section-title-gu t-gu">ઓનર્સ અને પાર્ટનર્સ સેક્શન</h2>
+      <p class="section-title-en t-en">Meet Our Management</p>
+      <div class="ornament-divider"><span></span><i>&#10022;</i><span></span></div>
+    </div>
+
+    <div class="management-grid">
+              <article class="partner-card">
+          <div class="partner-avatar">
+            <img src="assets/images/partner-1.jpg" alt="Partner 1">
+          </div>
+          <h3 class="partner-name">
+            <span class="t-gu">પાર્ટનર ૧</span>
+            <span class="bilingual-slash">/</span>
+            <span class="t-en">Partner 1</span>
+          </h3>
+          <p class="partner-role">
+            <span class="t-gu">મેનેજિંગ પાર્ટનર</span>
+            <span class="bilingual-slash">•</span>
+            <span class="t-en">Managing Partner</span>
+          </p>
+        </article>
+              <article class="partner-card">
+          <div class="partner-avatar">
+            <img src="assets/images/partner-2.jpg" alt="Partner 2">
+          </div>
+          <h3 class="partner-name">
+            <span class="t-gu">પાર્ટનર ૨</span>
+            <span class="bilingual-slash">/</span>
+            <span class="t-en">Partner 2</span>
+          </h3>
+          <p class="partner-role">
+            <span class="t-gu">ઓપરેશન્સ પાર્ટનર</span>
+            <span class="bilingual-slash">•</span>
+            <span class="t-en">Operations Partner</span>
+          </p>
+        </article>
+              <article class="partner-card">
+          <div class="partner-avatar">
+            <img src="assets/images/partner-3.jpg" alt="Partner 3">
+          </div>
+          <h3 class="partner-name">
+            <span class="t-gu">પાર્ટનર ૩</span>
+            <span class="bilingual-slash">/</span>
+            <span class="t-en">Partner 3</span>
+          </h3>
+          <p class="partner-role">
+            <span class="t-gu">હોસ્પિટાલિટી પાર્ટનર</span>
+            <span class="bilingual-slash">•</span>
+            <span class="t-en">Hospitality Partner</span>
+          </p>
+        </article>
+              <article class="partner-card">
+          <div class="partner-avatar">
+            <img src="assets/images/partner-1.jpg" alt="as">
+          </div>
+          <h3 class="partner-name">
+            <span class="t-gu">as</span>
+            <span class="bilingual-slash">/</span>
+            <span class="t-en">as</span>
+          </h3>
+          <p class="partner-role">
+            <span class="t-gu">as</span>
+            <span class="bilingual-slash">•</span>
+            <span class="t-en">as</span>
+          </p>
+        </article>
+          </div>
+  </div>
+</section>
+
+<!-- ========================================================================
+     Section 7: Location & Contact Us
+     ======================================================================== -->
+<section class="section-pad contact-section" id="contact" data-hotel-name="હોટલ શ્રી રામ વિલેજ">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title-gu t-gu">સ્થાન અને સંપર્ક</h2>
+      <p class="section-title-en t-en">Location &amp; Contact Us</p>
+      <div class="ornament-divider"><span></span><i>&#10022;</i><span></span></div>
+    </div>
+
+    <div class="contact-entrance-stage" id="contactEntranceStage">
+      <!-- Hotel Grand Entrance Doors Reveal -->
+      <div class="entrance-doors" aria-hidden="true">
+        <div class="door-toran">&#127804; પધારો • Welcome Inside Hotel Shree Ram Village &#127804;</div>
+        <div class="door-panel door-left">
+          <div class="door-frame-inner">
+            <span class="door-handle"></span>
+          </div>
+        </div>
+        <div class="door-panel door-right">
+          <div class="door-frame-inner">
+            <span class="door-handle"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+      <div class="map-card">
+        <iframe
+          title="Hotel Shree Ram Village Location Map"
+          src="https://maps.google.com/maps?q=Hotel+Shree+Ram+Village+Dahegam+Naroda+Road%2C+Gujarat+382305&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+        <div class="map-caption">
+          &#128205; Hotel Shree Ram Village — Hotel Shree Ram Village, Dahegam-Naroda Road, Gujarat - 382305        </div>
+      </div>
+
+      <div class="contact-details-card">
+        <div class="contact-info-list">
+          <div class="contact-info-item">
+            <div class="contact-icon">&#128205;</div>
+            <div>
+              <strong><span class="t-gu">સરનામું</span><span class="bilingual-slash"> / </span><span class="t-en">Address</span></strong>
+              <span class="t-gu">હોટલ શ્રી રામ વિલેજ, દહેગામ–નરોડા રોડ, ગુજરાત - 382305</span>
+              <span class="bilingual-slash"><br></span>
+              <span class="t-en">Hotel Shree Ram Village, Dahegam-Naroda Road, Gujarat - 382305</span>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-icon">&#128222;</div>
+            <div>
+              <strong><span class="t-gu">ફોન</span><span class="bilingual-slash"> / </span><span class="t-en">Phone</span></strong>
+              <a href="tel:+919198260470">+91 91982 60470</a>
+                              &nbsp;|&nbsp;
+                <a href="tel:+919990613510">+91 99906 13510</a>
+                          </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-icon">&#128338;</div>
+            <div>
+              <strong><span class="t-gu">સમય</span><span class="bilingual-slash"> / </span><span class="t-en">Opening Hours</span></strong>
+              <span class="t-gu">ખુલ્લું છે - સવારે ૧૧ થી રાત્રે ૧૧ વાગ્યા સુધી</span>
+              <span class="bilingual-slash"> • </span>
+              <span class="t-en">Open Daily: 11:00 AM – 11:00 PM</span>
+            </div>
+          </div>
+        </div>
+
+        <form id="contactMessageForm" class="message-form" method="POST" action="api/send_message.php">
+          <h3>
+            <span class="t-gu">મેસેજ મોકલો</span>
+            <span class="bilingual-slash">/</span>
+            <span class="t-en">Send a Message</span>
+          </h3>
+          <div class="msg-row">
+            <input type="text" name="name" class="form-control" placeholder="Your Name / તમારું નામ" required>
+            <input type="tel" name="phone" class="form-control" placeholder="Phone / ફોન નંબર" required>
+          </div>
+          <textarea name="message" rows="3" class="form-control" placeholder="Write your message or party inquiry... / તમારો મેસેજ લખો..." required></textarea>
+          <button type="submit" class="btn-send-msg">
+            <span class="t-gu">મેસેજ મોકલો</span><span class="bilingual-slash"> / </span><span class="t-en">Send Message</span>
+          </button>
+          <div id="contactFeedback" class="form-feedback" role="status"></div>
+        </form>
+      </div>
+    </div>
+    </div>
+  </div>
+
+  <!-- Interactive Server-with-Menu Thinking Prop Cursor -->
+  <div class="hotel-cursor-prop" id="hotelCursorProp" aria-hidden="true">
+    <div class="prop-thought-bubble" id="propThoughtBubble">
+      <span class="thought-dot d1"></span>
+      <span class="thought-dot d2"></span>
+      <span class="thought-text" id="propThoughtText">&#127858; ગુજરાતી થાળી?</span>
+    </div>
+    <svg class="prop-man-svg" viewBox="0 0 90 96" width="66" height="70">
+      <!-- Friendly Server / Guest with Menu Card -->
+      <ellipse cx="45" cy="90" rx="22" ry="4" fill="rgba(20,17,14,0.22)"/>
+      <!-- Body / Traditional Kurta & Vest -->
+      <path d="M27 86 L31 54 C31 48 59 48 59 54 L63 86 Z" fill="#6b4725"/>
+      <path d="M39 51 L45 64 L51 51 Z" fill="#fffaf0"/>
+      <!-- Head -->
+      <circle cx="45" cy="34" r="13" fill="#e5b28a"/>
+      <!-- Traditional Turban / Pagdi -->
+      <path d="M31 29 C31 18 59 18 59 29 C54 25 36 25 31 29 Z" fill="#d4a24c" stroke="#8a5b1e" stroke-width="1.5"/>
+      <circle cx="45" cy="21" r="3" fill="#b71c1c"/>
+      <!-- Eyes & Smile -->
+      <circle cx="40.5" cy="34" r="1.5" fill="#2a1d12"/>
+      <circle cx="49.5" cy="34" r="1.5" fill="#2a1d12"/>
+      <path d="M41 39 Q45 43 49 39" stroke="#2a1d12" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <!-- Arm + Thinking Hand -->
+      <path d="M31 58 Q22 48 33 41" stroke="#e5b28a" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <!-- Serving Menu Card held in right hand -->
+      <g class="prop-menu-card">
+        <rect x="54" y="46" width="24" height="30" rx="3" fill="#fffaf0" stroke="#d4a24c" stroke-width="2"/>
+        <line x1="59" y1="53" x2="73" y2="53" stroke="#8a5b1e" stroke-width="2"/>
+        <line x1="59" y1="59" x2="71" y2="59" stroke="#b5802d" stroke-width="1.5"/>
+        <line x1="59" y1="64" x2="73" y2="64" stroke="#b5802d" stroke-width="1.5"/>
+        <line x1="59" y1="69" x2="69" y2="69" stroke="#b5802d" stroke-width="1.5"/>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<!-- ========================================================================
+     Footer
+     ======================================================================== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="brand" style="margin-bottom:10px;">
+          <div class="brand-crest" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M8 12a4 4 0 0 0 8 0"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-gu t-gu">હોટલ શ્રી રામ વિલેજ</span>
+            <span class="brand-en t-en">Hotel Shree Ram Village</span>
+          </div>
+        </div>
+        <p class="t-gu">હોટલ શ્રી રામ વિલેજમાં શુદ્ધ ઘી અને પરંપરાગત મસાલાઓથી બનેલી અસલ ગુજરાતી થાળી, તાજું ભોજન અને પરિવાર સાથે આનંદદાયક સમય માણવાનું ઉત્તમ સ્થળ છે.</p>
+        <p class="t-en" style="margin-top:6px;">Hotel Shree Ram Village brings you authentic Gujarati Thali, fresh ingredients, warm traditional hospitality, and a joyful family dining atmosphere.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4><span class="t-gu">અમારા વિશે</span><span class="bilingual-slash"> / </span><span class="t-en">About Us</span></h4>
+        <ul class="footer-links">
+          <li>&#128222; +91 91982 60470</li>
+          <li>&#128231; info@hotelshreeramvillage.com</li>
+          <li>&#128338; Open Daily: 11:00 AM – 11:00 PM</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home / મુખ્ય પૃષ્ઠ</a></li>
+          <li><a href="#menu">Our Menu / મેનુ</a></li>
+          <li><a href="#booking">Table Booking / બુકિંગ</a></li>
+          <li><a href="#contact">Contact / સંપર્ક</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4><span class="t-gu">સોશિયલ મીડિયા</span><span class="bilingual-slash"> / </span><span class="t-en">Follow Us</span></h4>
+        <div class="social-row">
+          <a href="#contact" class="social-pill" aria-label="Facebook">f</a>
+          <a href="#contact" class="social-pill" aria-label="Instagram">IG</a>
+          <a href="#contact" class="social-pill" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 હોટલ શ્રી રામ વિલેજ (Hotel Shree Ram Village). All Rights Reserved.</span>
+      <a href="#top" style="font-weight:600;color:#6b4725;">&#8593; <span class="t-gu">ટોપ પર જાઓ</span><span class="bilingual-slash"> / </span><span class="t-en">Back to Top</span></a>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating Back to Top -->
+<button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top">&#8593;</button>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
