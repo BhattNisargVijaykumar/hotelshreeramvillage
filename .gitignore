@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+*.log
+*.mp4
+Desktop View Video.mp4
+Mobile view video.mp4
+.vscode/
+.idea/
